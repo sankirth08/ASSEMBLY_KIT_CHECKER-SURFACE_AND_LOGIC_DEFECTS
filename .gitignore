@@ -1,0 +1,9 @@
+Assembly_Kit_Checker/data/raw/
+Assembly_Kit_Checker/ml/artifacts/*_memory_bank.npy
+Assembly_Kit_Checker/outputs/
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
