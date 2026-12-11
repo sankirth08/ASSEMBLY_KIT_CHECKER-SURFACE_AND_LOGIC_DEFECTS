@@ -1,0 +1,7 @@
+[
+  "tests/test_inspection_history.py::test_existing_project_report_is_included_in_dashboard_history",
+  "tests/test_inspection_history.py::test_manual_accept_and_reject",
+  "tests/test_inspection_history.py::test_sqlite_history_persists_filters_and_exports_csv",
+  "tests/test_rule_engine_integration.py::test_count_rules_report_unconfigured_extra_components",
+  "tests/test_rule_engine_integration.py::test_position_and_pairing_rules_use_real_detection_boxes"
+]
