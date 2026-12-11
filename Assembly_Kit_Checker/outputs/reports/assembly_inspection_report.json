@@ -1,0 +1,249 @@
+{
+    "project": "Assembly Kit Checker",
+    "total_images": 3,
+    "passed_images": 1,
+    "failed_images": 2,
+    "total_rule_checks": 21,
+    "total_rule_violations": 5,
+    "inspection_results": [
+        {
+            "Image": "sample_01",
+            "Category": "breakfast_box",
+            "Inspection Status": "PASS",
+            "Total Rules": 7,
+            "Passed Rules": 7,
+            "Failed Rules": 0,
+            "Explanation": "Assembly inspection passed. All configured rules are satisfied. Passed rules: 7 Failed rules: 0"
+        },
+        {
+            "Image": "sample_02",
+            "Category": "breakfast_box",
+            "Inspection Status": "FAIL",
+            "Total Rules": 7,
+            "Passed Rules": 3,
+            "Failed Rules": 4,
+            "Explanation": "Assembly inspection failed with 4 rule violation(s). Extra 1 bread component(s) detected. Missing 1 fruit component(s). juice is misplaced. Detected at (0.80, 0.80). Required pairing between bread and fruit cannot be verified because a component is missing. Passed rules: 3 Failed rules: 4"
+        },
+        {
+            "Image": "sample_03",
+            "Category": "breakfast_box",
+            "Inspection Status": "FAIL",
+            "Total Rules": 7,
+            "Passed Rules": 6,
+            "Failed Rules": 1,
+            "Explanation": "Assembly inspection failed with 1 rule violation(s). bread is misplaced. Detected at (0.90, 0.90). Passed rules: 6 Failed rules: 1"
+        }
+    ],
+    "rule_violations": [
+        {
+            "Rule": "Count Rule",
+            "Component": "bread",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of bread components detected.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "fruit",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of fruit components detected.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "juice",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of juice components detected.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "bread",
+            "Expected": "x: 0.1-0.45, y: 0.1-0.45",
+            "Detected": "x: 0.25, y: 0.25",
+            "Status": "PASS",
+            "Explanation": "bread is in the correct position.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "fruit",
+            "Expected": "x: 0.55-0.9, y: 0.1-0.45",
+            "Detected": "x: 0.70, y: 0.25",
+            "Status": "PASS",
+            "Explanation": "fruit is in the correct position.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "juice",
+            "Expected": "x: 0.1-0.45, y: 0.55-0.9",
+            "Detected": "x: 0.25, y: 0.70",
+            "Status": "PASS",
+            "Explanation": "juice is in the correct position.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Pairing Rule",
+            "Component": "bread + fruit",
+            "Expected": "Distance <= 0.75",
+            "Detected": 0.45,
+            "Status": "PASS",
+            "Explanation": "bread and fruit satisfy the pairing distance rule.",
+            "Image": "sample_01",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "bread",
+            "Expected": 1,
+            "Detected": 2,
+            "Status": "FAIL",
+            "Explanation": "Extra 1 bread component(s) detected.",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "fruit",
+            "Expected": 1,
+            "Detected": 0,
+            "Status": "FAIL",
+            "Explanation": "Missing 1 fruit component(s).",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "juice",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of juice components detected.",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "bread",
+            "Expected": "x: 0.1-0.45, y: 0.1-0.45",
+            "Detected": "x: 0.25, y: 0.25",
+            "Status": "PASS",
+            "Explanation": "bread is in the correct position.",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "bread",
+            "Expected": "x: 0.1-0.45, y: 0.1-0.45",
+            "Detected": "x: 0.30, y: 0.30",
+            "Status": "PASS",
+            "Explanation": "bread is in the correct position.",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "juice",
+            "Expected": "x: 0.1-0.45, y: 0.55-0.9",
+            "Detected": "x: 0.80, y: 0.80",
+            "Status": "FAIL",
+            "Explanation": "juice is misplaced. Detected at (0.80, 0.80).",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Pairing Rule",
+            "Component": "bread + fruit",
+            "Expected": "Both components present",
+            "Detected": "One or both components missing",
+            "Status": "FAIL",
+            "Explanation": "Required pairing between bread and fruit cannot be verified because a component is missing.",
+            "Image": "sample_02",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "bread",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of bread components detected.",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "fruit",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of fruit components detected.",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Count Rule",
+            "Component": "juice",
+            "Expected": 1,
+            "Detected": 1,
+            "Status": "PASS",
+            "Explanation": "Correct number of juice components detected.",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "bread",
+            "Expected": "x: 0.1-0.45, y: 0.1-0.45",
+            "Detected": "x: 0.90, y: 0.90",
+            "Status": "FAIL",
+            "Explanation": "bread is misplaced. Detected at (0.90, 0.90).",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "fruit",
+            "Expected": "x: 0.55-0.9, y: 0.1-0.45",
+            "Detected": "x: 0.70, y: 0.25",
+            "Status": "PASS",
+            "Explanation": "fruit is in the correct position.",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Position Rule",
+            "Component": "juice",
+            "Expected": "x: 0.1-0.45, y: 0.55-0.9",
+            "Detected": "x: 0.25, y: 0.70",
+            "Status": "PASS",
+            "Explanation": "juice is in the correct position.",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        },
+        {
+            "Rule": "Pairing Rule",
+            "Component": "bread + fruit",
+            "Expected": "Distance <= 0.75",
+            "Detected": 0.68,
+            "Status": "PASS",
+            "Explanation": "bread and fruit satisfy the pairing distance rule.",
+            "Image": "sample_03",
+            "Category": "breakfast_box"
+        }
+    ]
+}

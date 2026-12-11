@@ -1,0 +1,4 @@
+Image,Category,Inspection Status,Total Rules,Passed Rules,Failed Rules,Explanation
+sample_01,breakfast_box,PASS,7,7,0,Assembly inspection passed. All configured rules are satisfied. Passed rules: 7 Failed rules: 0
+sample_02,breakfast_box,FAIL,7,3,4,"Assembly inspection failed with 4 rule violation(s). Extra 1 bread component(s) detected. Missing 1 fruit component(s). juice is misplaced. Detected at (0.80, 0.80). Required pairing between bread and fruit cannot be verified because a component is missing. Passed rules: 3 Failed rules: 4"
+sample_03,breakfast_box,FAIL,7,6,1,"Assembly inspection failed with 1 rule violation(s). bread is misplaced. Detected at (0.90, 0.90). Passed rules: 6 Failed rules: 1"

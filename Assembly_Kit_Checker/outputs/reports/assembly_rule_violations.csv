@@ -1,0 +1,22 @@
+Rule,Component,Expected,Detected,Status,Explanation,Image,Category
+Count Rule,bread,1,1,PASS,Correct number of bread components detected.,sample_01,breakfast_box
+Count Rule,fruit,1,1,PASS,Correct number of fruit components detected.,sample_01,breakfast_box
+Count Rule,juice,1,1,PASS,Correct number of juice components detected.,sample_01,breakfast_box
+Position Rule,bread,"x: 0.1-0.45, y: 0.1-0.45","x: 0.25, y: 0.25",PASS,bread is in the correct position.,sample_01,breakfast_box
+Position Rule,fruit,"x: 0.55-0.9, y: 0.1-0.45","x: 0.70, y: 0.25",PASS,fruit is in the correct position.,sample_01,breakfast_box
+Position Rule,juice,"x: 0.1-0.45, y: 0.55-0.9","x: 0.25, y: 0.70",PASS,juice is in the correct position.,sample_01,breakfast_box
+Pairing Rule,bread + fruit,Distance <= 0.75,0.45,PASS,bread and fruit satisfy the pairing distance rule.,sample_01,breakfast_box
+Count Rule,bread,1,2,FAIL,Extra 1 bread component(s) detected.,sample_02,breakfast_box
+Count Rule,fruit,1,0,FAIL,Missing 1 fruit component(s).,sample_02,breakfast_box
+Count Rule,juice,1,1,PASS,Correct number of juice components detected.,sample_02,breakfast_box
+Position Rule,bread,"x: 0.1-0.45, y: 0.1-0.45","x: 0.25, y: 0.25",PASS,bread is in the correct position.,sample_02,breakfast_box
+Position Rule,bread,"x: 0.1-0.45, y: 0.1-0.45","x: 0.30, y: 0.30",PASS,bread is in the correct position.,sample_02,breakfast_box
+Position Rule,juice,"x: 0.1-0.45, y: 0.55-0.9","x: 0.80, y: 0.80",FAIL,"juice is misplaced. Detected at (0.80, 0.80).",sample_02,breakfast_box
+Pairing Rule,bread + fruit,Both components present,One or both components missing,FAIL,Required pairing between bread and fruit cannot be verified because a component is missing.,sample_02,breakfast_box
+Count Rule,bread,1,1,PASS,Correct number of bread components detected.,sample_03,breakfast_box
+Count Rule,fruit,1,1,PASS,Correct number of fruit components detected.,sample_03,breakfast_box
+Count Rule,juice,1,1,PASS,Correct number of juice components detected.,sample_03,breakfast_box
+Position Rule,bread,"x: 0.1-0.45, y: 0.1-0.45","x: 0.90, y: 0.90",FAIL,"bread is misplaced. Detected at (0.90, 0.90).",sample_03,breakfast_box
+Position Rule,fruit,"x: 0.55-0.9, y: 0.1-0.45","x: 0.70, y: 0.25",PASS,fruit is in the correct position.,sample_03,breakfast_box
+Position Rule,juice,"x: 0.1-0.45, y: 0.55-0.9","x: 0.25, y: 0.70",PASS,juice is in the correct position.,sample_03,breakfast_box
+Pairing Rule,bread + fruit,Distance <= 0.75,0.68,PASS,bread and fruit satisfy the pairing distance rule.,sample_03,breakfast_box
